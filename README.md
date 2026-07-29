@@ -1,0 +1,2 @@
+# chinese_separable_word_recognition_langsc
+基于Lang-SC 语言结构分析框架构建的汉语离合词识别系统
